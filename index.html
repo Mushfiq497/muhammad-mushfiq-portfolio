@@ -2,329 +2,378 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Muhammad Mushfiq — Software Quality Assurance Engineer. Manual Testing, API Testing, Database Testing, and Bug Reporting.">
-  <title>Muhammad Mushfiq | SQA Engineer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muhammad Mushfiq | SQA Engineer: Manual, Automation and API Testing</title>
+  <meta name="description" content="Software Quality Assurance Engineer in Lahore, Pakistan. Manual, automation and API testing for web, Android and iOS apps with Postman, Playwright, Selenium and MySQL.">
+  <link rel="canonical" href="https://mushfiq497.github.io/muhammad-mushfiq-portfolio/">
+  <meta name="theme-color" content="#101b30">
+
+  <!-- Preview card shown when the link is shared on LinkedIn, WhatsApp, etc. -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Muhammad Mushfiq, SQA Engineer">
+  <meta property="og:description" content="Manual, API and automation testing for web, Android and iOS apps.">
+  <meta property="og:url" content="https://mushfiq497.github.io/muhammad-mushfiq-portfolio/">
+  <meta property="og:image" content="https://mushfiq497.github.io/muhammad-mushfiq-portfolio/images/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply a saved theme before the page paints, so it does not flash.
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Muhammad Mushfiq",
+    "jobTitle": "SQA Engineer",
+    "worksFor": { "@type": "Organization", "name": "Synch Travel" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Central Punjab" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Lahore", "addressCountry": "PK" },
+    "sameAs": ["https://www.linkedin.com/in/muhammad-mushfiq/", "https://github.com/Mushfiq497"]
+  }
+  </script>
 </head>
-<body>
-  <header class="header" id="header">
-    <nav class="nav container">
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
 
-      <ul class="nav__menu" id="nav-menu">
-        <li><a href="#home" class="nav__link active">Home</a></li>
-        <li><a href="#about" class="nav__link">About</a></li>
-        <li><a href="#skills" class="nav__link">Skills</a></li>
-        <li><a href="#education" class="nav__link">Education</a></li>
-        <li><a href="#contact" class="nav__link">Contact</a></li>
-      </ul>
-
-      <div class="nav__actions">
-        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
-          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        </button>
-        <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-    </nav>
+  <header class="bar">
+    <div class="wrap bar__in">
+      <a class="bar__name" href="#top">Muhammad Mushfiq</a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a class="nav__cv" href="Muhammad-Mushfiq-CV.pdf" download>Download CV</a>
+      </nav>
+      <button class="icon-btn" id="theme" type="button" aria-label="Switch between light and dark">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="2"/></svg>
+      </button>
+    </div>
   </header>
 
-  <main>
-    <!-- Hero -->
-    <section class="hero section" id="home">
-      <div class="container hero__container">
-        <div class="hero__content">
-          <p class="hero__greeting">Hello, I'm</p>
-          <h1 class="hero__name">Muhammad Mushfiq</h1>
-          <p class="hero__title">Software Quality Assurance (SQA) Engineer</p>
-          <p class="hero__description">
-            I am a Software Engineering graduate with experience in Manual Testing, API Testing,
-            Database Testing, and Bug Reporting. I enjoy ensuring software quality by identifying
-            defects, improving user experience, and delivering reliable applications.
-          </p>
-          <div class="hero__buttons">
-            <a href="#skills" class="btn btn--primary">View My Skills</a>
-            <a href="#contact" class="btn btn--outline">Contact Me</a>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero__in">
+        <div class="hero__text">
+          <h1>Muhammad Mushfiq</h1>
+          <p class="hero__role">Software Quality Assurance Engineer</p>
+          <p class="hero__lead">I test web and mobile applications through manual, automation and API testing, and report defects that developers can reproduce and fix.</p>
+          <div class="actions">
+            <a class="btn btn--main" href="#projects">View my projects</a>
+            <a class="btn" href="Muhammad-Mushfiq-CV.pdf" download>Download CV</a>
+            <a class="btn" href="#contact">Contact me</a>
           </div>
-          <div class="hero__social">
-            <a href="https://github.com/Mushfiq497" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-            </a>
-            <a href="https://www.linkedin.com/in/muhammad-mushfiq/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-            </a>
-            <a href="mailto:mushfiqmuhammad0@gmail.com" aria-label="Email">
-              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            </a>
+          <div class="social">
+            <a href="https://www.linkedin.com/in/muhammad-mushfiq/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg> LinkedIn</a>
+            <a href="https://github.com/Mushfiq497" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg> GitHub</a>
           </div>
         </div>
-        <div class="hero__image">
-          <div class="hero__avatar">
-          <img
-          src="images/profile.jpg.jpeg"
-          alt="Profile photo of Muhammad Mushfiq"
-          class="hero__photo">
-          </div>
-          <div class="hero__badge hero__badge--1">Postman</div>
-          <div class="hero__badge hero__badge--2">SQL</div>
-          <div class="hero__badge hero__badge--3">Jira</div>
+        <div class="portrait">
+          <img src="images/profile.jpg" width="880" height="1100" alt="Portrait of Muhammad Mushfiq">
+          <ul aria-label="Main tools">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h14l-4-4M21 16H7l4 4"/></svg>Postman</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l11 7-11 7z"/><path d="M4 5v14"/></svg>Playwright</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.66 3.6 3 8 3s8-1.34 8-3v-13M4 12c0 1.66 3.6 3 8 3s8-1.34 8-3"/></svg>SQL</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.200 6.800L21 12l-6.800 2.200L12 21l-2.200-6.800L3 12l6.800-2.200z"/></svg>Agentic AI</li>
+          </ul>
         </div>
       </div>
-      <a href="#about" class="hero__scroll" aria-label="Scroll down">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-      </a>
     </section>
 
-    <!-- About -->
-    <section class="about section" id="about">
-      <div class="container">
-        <div class="section__header">
-          <span class="section__tag">About Me</span>
-          <h2 class="section__title">Who I Am</h2>
+    <section class="facts" aria-label="At a glance">
+      <dl class="wrap facts__in">
+        <div><dt>Current role</dt><dd>SQA Engineer, Synch Travel</dd></div>
+        <div><dt>Experience</dt><dd>Around 1.5 years in software QA</dd></div>
+        <div><dt>Core tools</dt><dd>Postman, Playwright, Selenium, MySQL</dd></div>
+        <div><dt>Location</dt><dd>Lahore, Pakistan</dd></div>
+      </dl>
+    </section>
+
+    <section class="block" id="about">
+      <div class="wrap split">
+        <h2>About me</h2>
+        <div class="about">
+          <p class="about__lead">I'm a Software Engineering graduate who chose quality assurance. My degree helps me understand how an application is built. My job is to find out where it breaks.</p>
+          <p>At Synch Travel I test a travel booking platform across its admin, agent and customer portals, on web and mobile. Before that I tested web applications at Amrood Labs and built automated tests at Dafi Labs.</p>
+          <p>Most of my experience is in manual and API testing. I'm building on it with Playwright, Selenium and Robot Framework. I also use agentic AI testing to widen exploratory coverage and speed up defect reporting, and I validate every finding myself.</p>
         </div>
-        <div class="about__grid">
-          <div class="about__text">
-            <p>
-              I am a Software Engineering graduate with experience in Manual Testing, API Testing,
-              Database Testing, and Bug Reporting. I enjoy ensuring software quality by identifying
-              defects, improving user experience, and delivering reliable applications.
-            </p>
-            <p>
-              I am passionate about learning new testing tools and continuously improving my technical
-              skills. My focus is on delivering reliable, user-friendly software through thorough
-              testing and clear bug reporting.
-            </p>
-            <div class="about__stats">
-              <div class="stat">
-                <span class="stat__number" data-target="6">0</span><span class="stat__suffix">+</span>
-                <span class="stat__label">Testing Types</span>
-              </div>
-              <div class="stat">
-                <span class="stat__number" data-target="15">0</span><span class="stat__suffix">+</span>
-                <span class="stat__label">Skills &amp; Tools</span>
-              </div>
-              <div class="stat">
-                <span class="stat__number" data-target="4">0</span><span class="stat__suffix">+</span>
-                <span class="stat__label">Testing Areas</span>
-              </div>
-            </div>
-          </div>
-          <div class="about__info">
-            <div class="info-card">
-              <h3>Personal Info</h3>
+      </div>
+    </section>
+
+    <section class="block block--tint" id="experience">
+      <div class="wrap">
+        <h2>Experience</h2>
+        <ol class="jobs">
+          <li class="job">
+            <p class="job__when">Aug 2026 to present</p>
+            <div>
+              <h3>SQA Engineer, Synch Travel</h3>
+              <p class="job__meta">Full-time</p>
               <ul>
-                <li><strong>Name:</strong> Muhammad Mushfiq</li>
-                <li><strong>Location:</strong> Lahore, Pakistan</li>
-                <li><strong>Email:</strong> mushfiqmuhammad0@gmail.com</li>
-                <li><strong>Role:</strong> SQA Engineer</li>
+                <li>Perform functional, regression, integration and UI/UX testing across 28+ modules of a multi-portal travel booking platform (admin, B2B and B2C), covering booking, supplier, finance and reporting workflows.</li>
+                <li>Execute 90+ test cases and validate 20+ key user journeys on Android and iOS across devices, OS versions and screen sizes, in UAT and Production.</li>
+                <li>Apply agentic AI testing with Claude: AI agents explore web applications autonomously and surface potential defects, which I reproduce and validate manually before reporting.</li>
+                <li>Automate defect reporting with Claude, which creates structured tickets directly in the bug tracking tool and reduces manual reporting effort.</li>
               </ul>
-              <a href="mailto:your.email@example.com" class="btn btn--primary btn--sm">Contact Me</a>
+              <p class="job__tools">Postman, ClickUp, Claude</p>
             </div>
-          </div>
-        </div>
+          </li>
+          <li class="job">
+            <p class="job__when">Jul 2026 to Aug 2026</p>
+            <div>
+              <h3>SQA Engineer, Dafi Labs</h3>
+              <p class="job__meta">Part-time, remote</p>
+              <ul>
+                <li>Developed and ran 30+ automated test cases in Playwright and Selenium WebDriver for key web workflows.</li>
+                <li>Tested 20+ REST API endpoints in Postman with automated assertions.</li>
+                <li>Executed 50+ functional, regression, UI and end-to-end scenarios.</li>
+              </ul>
+              <p class="job__tools">Playwright, Selenium WebDriver, Cypress, Postman, Git, GitHub</p>
+            </div>
+          </li>
+          <li class="job">
+            <p class="job__when">Sep 2025 to Apr 2026</p>
+            <div>
+              <h3>SQA Engineer, Amrood Labs</h3>
+              <p class="job__meta">Full-time, started as an SQA intern</p>
+              <ul>
+                <li>Tested 10+ web application modules, covering business workflows, integrations and user-facing features.</li>
+                <li>Designed and maintained 100+ test cases and scenarios.</li>
+                <li>Documented and tracked 100+ defects with steps to reproduce, expected and actual results, severity, priority and evidence.</li>
+              </ul>
+              <p class="job__tools">YouTrack, Postman, SQL, MySQL</p>
+            </div>
+          </li>
+        </ol>
       </div>
     </section>
 
-    <!-- Skills -->
-    <section class="skills section" id="skills">
-      <div class="container">
-        <div class="section__header">
-          <span class="section__tag">My Expertise</span>
-          <h2 class="section__title">Testing Skills &amp; Tools</h2>
-        </div>
-        <div class="skills__grid">
-          <div class="skill-card">
-            <div class="skill-card__icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-            </div>
-            <h3>Manual Testing</h3>
-            <p>Functional, Regression, Smoke, and Sanity Testing with detailed test case writing and bug reporting.</p>
-            <div class="skill-bar" data-progress="90">
-              <div class="skill-bar__fill"></div>
-            </div>
-          </div>
-          <div class="skill-card">
-            <div class="skill-card__icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
-            </div>
-            <h3>API &amp; Database Testing</h3>
-            <p>API validation with Postman, database testing with SQL and MySQL, and data integrity checks.</p>
-            <div class="skill-bar" data-progress="85">
-              <div class="skill-bar__fill"></div>
-            </div>
-          </div>
-          <div class="skill-card">
-            <div class="skill-card__icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-            </div>
-            <h3>Tools &amp; Bug Tracking</h3>
-            <p>Jira, YouTrack, Git &amp; GitHub for issue tracking, collaboration, and version control.</p>
-            <div class="skill-bar" data-progress="80">
-              <div class="skill-bar__fill"></div>
-            </div>
-          </div>
-        </div>
-        <div class="skills__tags">
-          <span class="tag">Manual Testing</span>
-          <span class="tag">Functional Testing</span>
-          <span class="tag">Regression Testing</span>
-          <span class="tag">Smoke Testing</span>
-          <span class="tag">Sanity Testing</span>
-          <span class="tag">API Testing</span>
-          <span class="tag">Database Testing</span>
-          <span class="tag">Bug Reporting</span>
-          <span class="tag">Test Case Writing</span>
-          <span class="tag">SQL</span>
-          <span class="tag">Postman</span>
-          <span class="tag">Jira</span>
-          <span class="tag">YouTrack</span>
-          <span class="tag">MySQL</span>
-          <span class="tag">Git &amp; GitHub</span>
-        </div>
-      </div>
-    </section>
+    <section class="block" id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
 
-    <!-- Education & Career Goals -->
-    <section class="projects section" id="education">
-      <div class="container">
-        <div class="section__header">
-          <span class="section__tag">Background</span>
-          <h2 class="section__title">Education &amp; Career Goals</h2>
-        </div>
-        <div class="projects__grid">
-          <article class="project-card">
-            <div class="project-card__image project-card__image--1">
-              <div class="project-card__overlay">
-                <span class="project-card__link">Education</span>
-              </div>
-            </div>
-            <div class="project-card__content">
-              <h3>Bachelor of Science in Software Engineering</h3>
-              <p>Graduated from University of Central Punjab (UCP) with a strong foundation in software development and quality assurance practices.</p>
-              <div class="project-card__tags">
-                <span>Software Engineering</span>
-                <span>UCP</span>
-                <span>Graduate</span>
-              </div>
-            </div>
+        <article class="case">
+          <figure class="case__shot"><img src="images/projects/synch-travel.webp" width="800" height="446" alt="Synch Travel app screens: menu, create quotation and confirmed quotations" loading="lazy"></figure>
+          <div class="case__intro">
+            <h3>Synch Travel</h3>
+            <p class="card__type">Web portals, Android and iOS apps</p>
+            <p>A management platform for travel agencies. Staff use it to handle quotations, bookings, customers, agents and suppliers in one place.</p>
+            <a class="link" href="https://play.google.com/store/apps/details?id=com.synchtravel.apeit" target="_blank" rel="noopener">View the app on Google Play</a>
+          </div>
+          <dl class="case__facts">
+            <div><dt>Challenge</dt><dd>The same booking workflows have to work across three portals and two mobile platforms, on many devices and OS versions.</dd></div>
+            <div><dt>Approach</dt><dd>Manual, functional, UI, regression, integration and API testing, checked in both UAT and Production.</dd></div>
+            <div><dt>Key scenarios</dt><dd>Flights, hotels, transfers, visas, excursions, quotations, leads and bookings.</dd></div>
+            <div><dt>My contribution</dt><dd>Covered 28+ modules and 20+ key mobile journeys, and reported defects throughout the Agile cycle.</dd></div>
+          </dl>
+        </article>
+
+        <div class="cards">
+          <article class="card">
+            <img src="images/projects/decision-metro.webp" width="880" height="495" alt="Decision Metro home page" loading="lazy">
+            <h3>Decision Metro</h3>
+            <p class="card__type">Web application</p>
+            <p>A decision-making tool that uses an AI guide to help people compare their options on topics like education, work and money.</p>
+            <h4>What I tested</h4>
+            <ul><li>Key user journeys from start to finish</li><li>Data accuracy</li><li>System responses</li></ul>
+            <p class="card__how">Manual, functional and API testing in an Agile team.</p>
+            <a class="link" href="https://www.decisionmetro.com/" target="_blank" rel="noopener">Visit decisionmetro.com</a>
           </article>
-          <article class="project-card">
-            <div class="project-card__image project-card__image--2">
-              <div class="project-card__overlay">
-                <span class="project-card__link">Career Goals</span>
-              </div>
-            </div>
-            <div class="project-card__content">
-              <h3>Career Goals</h3>
-              <p>My goal is to build a successful career as a Software Quality Assurance Engineer by continuously improving my testing skills, learning automation testing, and contributing to high-quality software products.</p>
-              <div class="project-card__tags">
-                <span>SQA Engineer</span>
-                <span>Automation</span>
-                <span>Quality</span>
-              </div>
-            </div>
+          <article class="card">
+            <img src="images/projects/uni-learn.webp" width="880" height="495" alt="Uni Learn page showing its learning areas" loading="lazy">
+            <h3>Uni Learn</h3>
+            <p class="card__type">Online learning platform</p>
+            <p>A project-based learning platform where learners set their own goals and work with mentors.</p>
+            <h4>What I tested</h4>
+            <ul><li>Onboarding flow</li><li>Project modules</li><li>Mentor interaction</li></ul>
+            <p class="card__how">Interface behaviour, system responses and data handling.</p>
+            <a class="link" href="https://www.uni-learn.online/" target="_blank" rel="noopener">Visit uni-learn.online</a>
           </article>
-          <article class="project-card">
-            <div class="project-card__image project-card__image--3">
-              <div class="project-card__overlay">
-                <span class="project-card__link">Testing Focus</span>
-              </div>
-            </div>
-            <div class="project-card__content">
-              <h3>Testing Expertise</h3>
-              <p>Experienced in Manual Testing, API Testing, Database Testing, and Bug Reporting — ensuring defects are caught early and user experience stays reliable.</p>
-              <div class="project-card__tags">
-                <span>Manual Testing</span>
-                <span>API Testing</span>
-                <span>Database Testing</span>
-              </div>
-            </div>
+          <article class="card">
+            <img src="images/projects/al-hijaz-tours.webp" width="784" height="441" alt="Al Hijaz Tours booking search" loading="lazy">
+            <h3>Al Hijaz Tours</h3>
+            <p class="card__type">Travel booking website</p>
+            <p>The public website of a UK Hajj and Umrah travel agency, with search for packages, hotels, flights and transfers.</p>
+            <h4>What I tested</h4>
+            <ul><li>Umrah, Hajj, group and holiday packages</li><li>Hotels, flights, transfers and activities</li><li>Customer journeys from search to booking</li></ul>
+            <p class="card__how">Functional, UI and end-to-end testing across all website modules.</p>
+            <a class="link" href="https://alhijaztours.net/" target="_blank" rel="noopener">Visit alhijaztours.net</a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Contact -->
-    <section class="contact section" id="contact">
-      <div class="container">
-        <div class="section__header">
-          <span class="section__tag">Get In Touch</span>
-          <h2 class="section__title">Contact Me</h2>
+    <section class="block block--tint" id="automation">
+      <div class="wrap">
+        <h2>Automation practice</h2>
+        <p class="intro">Test suites I built against public demo sites. The code is open, so you can read every test.</p>
+        <div class="suites">
+          <article class="suite">
+            <h3>Online shop tests in Playwright</h3>
+            <p>Five browser tests for Sauce Demo, a public demo shop, written in JavaScript with the Page Object Model. A failed test saves a screenshot and video.</p>
+            <a class="link" href="https://github.com/Mushfiq497/Week3-Automation-Testing/tree/main/Playwright" target="_blank" rel="noopener">View the Playwright code</a>
+            <details><summary>See what the five tests check</summary>
+          <table class="cases" aria-label="Playwright tests">
+            <thead><tr><th scope="col">Test</th><th scope="col">Expected result</th></tr></thead>
+            <tbody>
+              <tr><td>Open the site</td><td>Title and logo are correct</td></tr>
+              <tr><td>Log in with valid details</td><td>Product list opens</td></tr>
+              <tr><td>Log in with a wrong password</td><td>Error message appears</td></tr>
+              <tr><td>Open a product</td><td>Product page has a back button</td></tr>
+              <tr><td>Add a product to the cart</td><td>Cart badge updates</td></tr>
+            </tbody>
+          </table>
+            </details>
+          </article>
+          <article class="suite">
+            <h3>REST API tests in Postman</h3>
+            <p>Eight requests with 29 automated checks against JSONPlaceholder, a public practice API. They cover create, read, update and delete, plus a missing record.</p>
+            <a class="link" href="https://github.com/Mushfiq497/Week3-Automation-Testing/tree/main/Postman" target="_blank" rel="noopener">View the Postman collection</a>
+            <details><summary>See all eight requests</summary>
+          <table class="cases cases--api" aria-label="Postman requests">
+            <thead><tr><th scope="col">Method</th><th scope="col">Request</th><th scope="col">Status</th><th scope="col">Checks</th></tr></thead>
+            <tbody>
+              <tr><td>GET</td><td>All posts</td><td>200</td><td>4</td></tr>
+              <tr><td>GET</td><td>One post</td><td>200</td><td>4</td></tr>
+              <tr><td>GET</td><td>Comments</td><td>200</td><td>4</td></tr>
+              <tr><td>GET</td><td>Missing post</td><td>404</td><td>2</td></tr>
+              <tr><td>POST</td><td>Create a post</td><td>201</td><td>5</td></tr>
+              <tr><td>PUT</td><td>Replace a post</td><td>200</td><td>5</td></tr>
+              <tr><td>PATCH</td><td>Edit a title</td><td>200</td><td>3</td></tr>
+              <tr><td>DELETE</td><td>Delete a post</td><td>200</td><td>2</td></tr>
+            </tbody>
+          </table>
+            </details>
+          </article>
         </div>
-        <div class="contact__grid">
-          <div class="contact__info">
-            <p class="contact__intro">
-              Looking for a dedicated SQA Engineer? I'd love to connect. Whether it's about
-              testing opportunities or collaboration, feel free to reach out.
-            </p>
-            <div class="contact__details">
-              <div class="contact__item">
-                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                <div>
-                  <strong>Email</strong>
-                  <a href="mailto:mushfiqmuhammad0@gmail.com">mushfiqmuhammad0@gmail.com</a>
-                </div>
-              </div>
-              <div class="contact__item">
-                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                <div>
-                  <strong>Location</strong>
-                  <span>Lahore, Pakistan</span>
-                </div>
-              </div>
-              <div class="contact__item">
-                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                <div>
-                  <strong>LinkedIn</strong>
-                  <a href="https://www.linkedin.com/in/muhammad-mushfiq/" target="_blank" rel="noopener noreferrer">www.linkedin.com/in/muhammad-mushfiq</a>
-                </div>
-              </div>
-              <div class="contact__item">
-                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                <div>
-                  <strong>GitHub</strong>
-                  <a href="https://github.com/Mushfiq497" target="_blank" rel="noopener noreferrer">www.github.com/Mushfiq497</a>
-                </div>
-              </div>
-            </div>
+        <p class="also">The same repository has the shop login automated in Cypress, Selenium WebDriver and Robot Framework. <a class="link" href="https://github.com/Mushfiq497/Week3-Automation-Testing" target="_blank" rel="noopener">See the full repository</a></p>
+      </div>
+    </section>
+
+    <section class="block" id="skills">
+      <div class="wrap">
+        <h2>Technical skills</h2>
+        <ul class="skills">
+          <li class="skill skill--wide">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="1"/><path d="M9 4V2.5h6V4M8.5 11l1.5 1.5L12.500 10M8.500 16.500l1.500 1.500 2.500-2.500M15 11.500h1M15 17h1"/></svg>
+            <h3>Manual testing</h3>
+            <ul class="tags"><li>Functional</li><li>Regression</li><li>Smoke</li><li>Sanity</li><li>Exploratory</li><li>Integration</li><li>End-to-end</li><li>UI/UX</li><li>UAT</li><li>Test planning</li><li>Test cases</li><li>Bug reporting</li></ul>
+          </li>
+          <li class="skill">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l11 7-11 7z"/><path d="M4 5v14"/></svg>
+            <h3>Automation testing</h3>
+            <ul class="tags"><li>Playwright</li><li>Selenium WebDriver</li><li>Cypress</li><li>Robot Framework</li><li>Page Object Model</li></ul>
+          </li>
+          <li class="skill">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.200 6.800L21 12l-6.800 2.200L12 21l-2.200-6.800L3 12l6.800-2.200z"/></svg>
+            <h3>Agentic AI testing</h3>
+            <ul class="tags"><li>Claude</li><li>AI-driven exploratory testing</li><li>Human-in-the-loop validation</li><li>Automated defect reporting</li></ul>
+          </li>
+          <li class="skill">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h14l-4-4M21 16H7l4 4"/></svg>
+            <h3>API testing</h3>
+            <ul class="tags"><li>Postman</li><li>REST APIs</li><li>Automated assertions</li><li>Status and error checks</li></ul>
+          </li>
+          <li class="skill">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.500" rx="8" ry="3"/><path d="M4 5.500v13c0 1.660 3.600 3 8 3s8-1.340 8-3v-13M4 12c0 1.660 3.600 3 8 3s8-1.340 8-3"/></svg>
+            <h3>Database testing</h3>
+            <ul class="tags"><li>MySQL</li><li>Data validation</li></ul>
+          </li>
+          <li class="skill">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>
+            <h3>Programming and scripting</h3>
+            <ul class="tags"><li>JavaScript</li><li>SQL</li></ul>
+          </li>
+          <li class="skill skill--wide">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.500-5.800M20 3v4.500h-4.500"/></svg>
+            <h3>Testing methodologies</h3>
+            <ul class="tags"><li>Agile</li><li>Scrum</li><li>SDLC</li><li>STLC</li><li>Bug life cycle</li><li>Requirement analysis</li><li>QA documentation</li></ul>
+          </li>
+          <li class="skill skill--full">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
+            <h3>Tools and technologies</h3>
+            <ul class="tags"><li>ClickUp</li><li>Jira</li><li>YouTrack</li><li>Trello</li><li>Git</li><li>GitHub</li><li>VS Code</li><li>IntelliJ IDEA</li><li>BlueStacks</li><li>Cursor</li><li>Claude</li><li>Slack</li><li>Microsoft Teams</li></ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block block--tint" id="education">
+      <div class="wrap split">
+        <h2>Education</h2>
+        <!-- CERTIFICATIONS: when you earn one, change this heading to "Education and certifications" and copy an entry below. -->
+        <ul class="edu">
+          <li>
+            <h3>BS Software Engineering</h3>
+            <p>University of Central Punjab, Lahore</p>
+            <p class="edu__when">Aug 2020 to Jul 2025</p>
+            <dl>
+              <div><dt>Final year project: Passenger Import System</dt><dd>Tested matching logic, transaction flow and tracking, and identified usability and performance issues.</dd></div>
+              <div><dt>Course project: Selenium web testing</dt><dd>Tested a web application with Selenium IDE as part of a team, April to May 2024.</dd></div>
+            </dl>
+          </li>
+          <li>
+            <h3>FSc Pre-Engineering</h3>
+            <p>Punjab Group of Colleges</p>
+            <p class="edu__when">Aug 2018 to Aug 2020</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact__in">
+        <div>
+          <h2>Hiring a QA engineer?</h2>
+          <p class="contact__lead">I'm open to SQA, QA and QA automation roles. Tell me about the role or the product you need tested.</p>
+          <ul class="contact__list">
+            <li><a href="mailto:mushfiqmuhammad0@gmail.com"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="M3 6.500l9 6.500 9-6.500"/></svg>Email</a> <button class="copy" id="copy" type="button">Copy address</button></li>
+            <li><a href="https://www.linkedin.com/in/muhammad-mushfiq/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>LinkedIn</a></li>
+            <li><a href="https://github.com/Mushfiq497" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>GitHub</a></li>
+          </ul>
+          <a class="btn contact__cv" href="Muhammad-Mushfiq-CV.pdf" download>Download CV</a>
+        </div>
+        <!-- Messages are delivered by formsubmit.co. The first one after going live sends an activation email: open it and confirm once. -->
+        <form id="form" action="https://formsubmit.co/mushfiqmuhammad0@gmail.com" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="New message from your portfolio">
+          <p hidden><label>Leave this empty <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+            <p class="field__error" id="name-error"></p>
           </div>
-          <form class="contact__form" id="contact-form" novalidate>
-            <div class="form-group">
-              <label for="name">Name</label>
-              <input type="text" id="name" name="name" placeholder="Your name" required>
-              <span class="form-error" id="name-error"></span>
-            </div>
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" placeholder="your@email.com" required>
-              <span class="form-error" id="email-error"></span>
-            </div>
-            <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
-              <span class="form-error" id="message-error"></span>
-            </div>
-            <button type="submit" class="btn btn--primary btn--full">Send Message</button>
-            <p class="form-success" id="form-success" hidden>Message sent successfully! I'll get back to you soon.</p>
-          </form>
-        </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+            <p class="field__error" id="email-error"></p>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+            <p class="field__error" id="message-error"></p>
+          </div>
+          <button class="btn btn--main" id="send" type="submit">Send message</button>
+          <p class="form-status" id="status" role="status"></p>
+        </form>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer__container">
-      <p>&copy; <span id="year"></span> Muhammad Mushfiq. All rights reserved.</p>
-      <a href="#home" class="footer__top" aria-label="Back to top">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
-      </a>
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <p>&copy; <span id="year">2026</span> Muhammad Mushfiq</p>
+      <a href="#top">Back to top</a>
     </div>
   </footer>
 
