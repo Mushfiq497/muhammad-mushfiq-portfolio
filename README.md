@@ -15,7 +15,7 @@ The site is plain HTML, CSS and JavaScript, with no build step. Open `index.html
 ## Update it
 
 - **CV:** replace `Muhammad-Mushfiq-CV.pdf` with the new file, keeping the same name.
-- **Project images:** in `images/projects/`.
+- **Project images:** named `project-*.webp`.
 - **Contact form:** messages are delivered by formsubmit.co. After going live, send one test message and confirm the activation email once.
 
 Font: Instrument Sans, under the SIL Open Font License.
